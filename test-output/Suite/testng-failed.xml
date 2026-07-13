@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <listeners>
+    <listener class-name="data.AdReport"/>
+  </listeners>
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="test.RediffTest">
+        <methods>
+          <include name="getCountryName"/>
+          <include name="setUp"/>
+          <include name="validateCountrySelected"/>
+          <include name="fillRegistrationForm"/>
+          <include name="driverClose"/>
+          <include name="newRediffIdTest"/>
+        </methods>
+      </class> <!-- test.RediffTest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
